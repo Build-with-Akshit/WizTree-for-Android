@@ -1,0 +1,1426 @@
+﻿[ +432 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[   +4 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[   +1 ms] executing: [C:\Users\akshi\FlutterDEV\SDK\flutter/] git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[ +349 ms] Exit code 0 from: git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[        ] 2026-01-28 13:43:12 -0800
+[  +73 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +7 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +540 ms] executing: C:\Users\akshi\AppData\Local\Android\sdk\platform-tools\adb.exe devices -l
+[ +191 ms] List of devices attached
+           10BG131Y3Z008HF        device product:I2409i model:I2409 device:I2409 transport_id:28
+[  +13 ms] C:\Users\akshi\AppData\Local\Android\sdk\platform-tools\adb.exe -s 10BG131Y3Z008HF shell getprop
+[ +271 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[   +3 ms] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +515 ms] Skipping pub get: version match.
+[+1071 ms] Found plugin permission_handler at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-12.0.1\
+[  +11 ms] Found plugin permission_handler_windows at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[  +23 ms] Found plugin permission_handler_html at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[  +11 ms] Found plugin permission_handler_apple at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[  +10 ms] Found plugin permission_handler_android at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-13.0.1\
+[  +21 ms] Found plugin path_provider at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[  +22 ms] Found plugin path_provider_windows at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[  +25 ms] Found plugin path_provider_linux at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[  +14 ms] Found plugin path_provider_foundation at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[  +96 ms] Found plugin path_provider_android at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[ +233 ms] Found plugin permission_handler at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-12.0.1\
+[   +3 ms] Found plugin permission_handler_windows at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[  +10 ms] Found plugin permission_handler_html at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[  +11 ms] Found plugin permission_handler_apple at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +4 ms] Found plugin permission_handler_android at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-13.0.1\
+[   +7 ms] Found plugin path_provider at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +5 ms] Found plugin path_provider_windows at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[  +15 ms] Found plugin path_provider_linux at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[  +10 ms] Found plugin path_provider_foundation at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[  +37 ms] Found plugin path_provider_android at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[  +20 ms] Generating C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[  +45 ms] Skipping generating GeneratedPluginRegistrant.java because it is up-to-date.
+[   +5 ms] ro.hardware = mt6835
+[        ] ro.build.characteristics = default
+[ +329 ms] Initializing file store
+[  +41 ms] Skipping target: gen_localizations
+[   +8 ms] gen_dart_plugin_registrant: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\.dart_tool\package_config.json,C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\.dart_tool\flutter_build\dart_plugin_registrant.dart}
+[ +241 ms] Found plugin permission_handler at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-12.0.1\
+[   +6 ms] Found plugin permission_handler_windows at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[  +17 ms] Found plugin permission_handler_html at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[  +11 ms] Found plugin permission_handler_apple at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[  +39 ms] Found plugin permission_handler_android at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-13.0.1\
+[   +3 ms] Found plugin path_provider at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +6 ms] Found plugin path_provider_windows at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[  +10 ms] Found plugin path_provider_linux at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +5 ms] Found plugin path_provider_foundation at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[  +40 ms] Found plugin path_provider_android at C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\
+[  +23 ms] Skipping generating dart_plugin_registrant.dart because it is up-to-date.
+[        ] gen_dart_plugin_registrant: Complete
+[   +4 ms] Skipping target: _composite
+[   +3 ms] complete
+[  +49 ms] Launching lib\main.dart on I2409 in debug mode...
+[  +10 ms] C:\Users\akshi\FlutterDEV\SDK\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe C:\Users\akshi\FlutterDEV\SDK\flutter\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root C:\Users\akshi\FlutterDEV\SDK\flutter\bin\cache\artifacts\engine\common\flutter_patched_sdk/ --incremental --target=flutter --experimental-emit-debug-metadata -DFLUTTER_VERSION=3.38.9 -DFLUTTER_CHANNEL=stable -DFLUTTER_GIT_URL=https://github.com/flutter/flutter.git -DFLUTTER_FRAMEWORK_REVISION=67323de285 -DFLUTTER_ENGINE_REVISION=587c18f873 -DFLUTTER_DART_VERSION=3.10.8 --output-dill C:\Users\akshi\AppData\Local\Temp\flutter_tools.c203a9e8\flutter_tool.74675c2d\app.dill --packages C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\.dart_tool\package_config.json -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --filesystem-scheme org-dartlang-root --initialize-from-dill build\f537d389bd7fe17e116f8b847863fcdd.cache.dill.track.dill --source file:///C:/Users/akshi/OneDrive/Desktop/Cz_proj/wiztree_android/.dart_tool/flutter_build/dart_plugin_registrant.dart --source package:flutter/src/dart_plugin_registrant.dart -Dflutter.dart_plugin_registrant=file:///C:/Users/akshi/OneDrive/Desktop/Cz_proj/wiztree_android/.dart_tool/flutter_build/dart_plugin_registrant.dart --verbosity=error --enable-experiment=alternative-invalidation-strategy
+[ +105 ms] executing: C:\Users\akshi\AppData\Local\Android\sdk\platform-tools\adb.exe -s 10BG131Y3Z008HF shell -x logcat -v time -t 1
+[  +31 ms] <- compile package:wiztree_android/main.dart
+[+1736 ms] executing: C:\Users\akshi\AppData\Local\Android\sdk\platform-tools\adb.exe version
+[+1496 ms] Android Debug Bridge version 1.0.41
+           Version 36.0.2-14143358
+           Installed as C:\Users\akshi\AppData\Local\Android\sdk\platform-tools\adb.exe
+           Running on Windows 10.0.19045
+[   +5 ms] executing: C:\Users\akshi\AppData\Local\Android\sdk\platform-tools\adb.exe start-server
+[ +579 ms] Building APK
+[  +36 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[+1177 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[        ] openjdk version "21.0.9" 2025-10-21
+           OpenJDK Runtime Environment (build 21.0.9+-14649483-b1163.86)
+           OpenJDK 64-Bit Server VM (build 21.0.9+-14649483-b1163.86, mixed mode)
+[ +183 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[ +602 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[        ] openjdk version "21.0.9" 2025-10-21
+           OpenJDK Runtime Environment (build 21.0.9+-14649483-b1163.86)
+           OpenJDK 64-Bit Server VM (build 21.0.9+-14649483-b1163.86, mixed mode)
+[   +4 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[+1081 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[        ] openjdk version "21.0.9" 2025-10-21
+           OpenJDK Runtime Environment (build 21.0.9+-14649483-b1163.86)
+           OpenJDK 64-Bit Server VM (build 21.0.9+-14649483-b1163.86, mixed mode)
+[  +19 ms] Top-level Gradle build file not found, skipping migration of task "clean".
+[   +5 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java --version
+[ +576 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java --version
+[        ] openjdk 21.0.9 2025-10-21
+           OpenJDK Runtime Environment (build 21.0.9+-14649483-b1163.86)
+           OpenJDK 64-Bit Server VM (build 21.0.9+-14649483-b1163.86, mixed mode)
+[   +3 ms] Version of Java is different than impacted version, no migration attempted.
+[   +9 ms] CMake project not found, skipping support Android 15 16k page size migration.
+[  +12 ms] Using gradle from C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\gradlew.bat.
+[  +27 ms] LocalFile: 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\build.gradle.kts' doesn't provide an AGP version. Checking settings.
+[   +2 ms] LocalFile: 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\settings.gradle.kts' provides AGP version: 8.11.1
+[ +158 ms] Running Gradle task 'assembleDebug'...
+[   +2 ms] executing: [C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android/] C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\gradlew.bat --full-stacktrace --info -Pverbose=true -Ptarget-platform=android-arm64 -Ptarget=C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuMzguOQ==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049NjczMjNkZTI4NQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049NTg3YzE4Zjg3Mw==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMC44 -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=false -Pfilesystem-scheme=org-dartlang-root assembleDebug
+[+8320 ms] Initialized native services in: C:\Users\akshi\.gradle\native
+[  +20 ms] Initialized jansi services in: C:\Users\akshi\.gradle\native
+[+2623 ms] Removing daemon from the registry due to communication failure. Daemon information: DaemonInfo{pid=6996, address=[fd657e6f-4f0c-4d8b-9ac2-c857cbd39f90 port:52474, addresses:[/127.0.0.1]], state=Idle, lastBusy=1771074205945, context=DefaultDaemonContext[uid=9d01c93b-1098-4f68-a1c1-38ea63b07375,javaHome=C:\Program Files\Android\Android Studio\jbr,javaVersion=21,javaVendor=JetBrains s.r.o.,daemonRegistryDir=C:\Users\akshi\.gradle\daemon,pid=6996,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=UTF-8,-Duser.country=IN,-Duser.language=en,-Duser.variant]}
+[ +393 ms] Removing 0 daemon stop events from registry
+[ +485 ms] Previous Daemon (2504) stopped at Sat Feb 14 18:15:46 IST 2026 stop command received
+[   +1 ms] Previous Daemon (7600) stopped at Sat Feb 14 18:15:46 IST 2026 stop command received
+[        ] Previous Daemon (6268) stopped at Sat Feb 14 17:58:59 IST 2026 after being idle for 2 minutes and not recently used and to reclaim system physical memory
+[        ] Previous Daemon (9252) stopped at Sat Feb 14 18:15:45 IST 2026 by user or operating system
+[        ] Previous Daemon (2592) stopped at Sat Feb 14 18:15:45 IST 2026 by user or operating system
+[        ] Previous Daemon (6996) stopped at Sat Feb 14 18:39:28 IST 2026 by user or operating system
+[        ] Starting a Gradle Daemon, 1 incompatible and 6 stopped Daemons could not be reused, use --status for details
+[   +1 ms] Received JVM installation metadata from 'C:\Program Files\Android\Android Studio\jbr': {JAVA_HOME=C:\Program Files\Android\Android Studio\jbr, JAVA_VERSION=21.0.9, JAVA_VENDOR=JetBrains s.r.o., RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.9+-14649483-b1163.86, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.9+-14649483-b1163.86, VM_VENDOR=JetBrains s.r.o., OS_ARCH=amd64}
+[+1110 ms] Starting process 'Gradle build daemon'. Working directory: C:\Users\akshi\.gradle\daemon\8.14 Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED -XX:MaxMetaspaceSize=4G -XX:ReservedCodeCacheSize=512m -XX:+HeapDumpOnOutOfMemoryError -Xmx8G -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -cp C:\Users\akshi\.gradle\wrapper\dists\gradle-8.14-all\c2qonpi39x1mddn7hk5gh9iqj\gradle-8.14\lib\gradle-daemon-main-8.14.jar -javaagent:C:\Users\akshi\.gradle\wrapper\dists\gradle-8.14-all\c2qonpi39x1mddn7hk5gh9iqj\gradle-8.14\lib\agents\gradle-instrumentation-agent-8.14.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 8.14
+[ +229 ms] Successfully started process 'Gradle build daemon'
+[+17638 ms] An attempt to start the daemon took 17.929 secs.
+[ +572 ms] The client will now receive all logging from the daemon (pid: 212). The daemon log file: C:\Users\akshi\.gradle\daemon\8.14\daemon-212.out.log
+[        ] Starting build in new daemon [memory: 8 GiB]
+[+4294 ms] Using 2 worker leases.
+[+8480 ms] Received JVM installation metadata from 'C:\Program Files\Android\Android Studio\jbr': {JAVA_HOME=C:\Program Files\Android\Android Studio\jbr, JAVA_VERSION=21.0.9, JAVA_VENDOR=JetBrains s.r.o., RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.9+-14649483-b1163.86, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.9+-14649483-b1163.86, VM_VENDOR=JetBrains s.r.o., OS_ARCH=amd64}
+[+2501 ms] Watching the file system is configured to be enabled if available
+[ +109 ms] Now considering [C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android] as hierarchies to watch
+[        ] File system watching is active
+[+3141 ms] Starting Build
+[+6854 ms] Now considering [C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle, C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android] as hierarchies to watch
+[+7014 ms] > Configure project :gradle
+[   +1 ms] Evaluating project ':gradle' using build file 'C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\build.gradle.kts'.
+[ +283 ms] Resolved plugin [id: 'org.gradle.java-gradle-plugin']
+[        ] Resolved plugin [id: 'org.gradle.groovy']
+[+1500 ms] Resolved plugin [id: 'org.gradle.kotlin.kotlin-dsl', version: '5.2.0']
+[   +1 ms] Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '1.9.20']
+[+10495 ms] Using Kotlin Gradle Plugin gradle85 variant
+[+2521 ms] kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+[ +184 ms] kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+[ +705 ms] file or directory 'C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\java', not found
+[+4379 ms] Resolved plugin [id: 'dev.flutter.flutter-plugin-loader', version: '1.0.0']
+[   +1 ms] Resolved plugin [id: 'com.android.application', version: '8.11.1', apply: false]
+[  +98 ms] Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '2.1.0', apply: false]
+[+1885 ms] Resolve mutations for :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[#50,included builds,5,main]) started.
+[  +86 ms] :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[#51,Execution worker,5,main]) started.
+[ +243 ms] > Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[   +1 ms] Skipping task ':gradle:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+[   +1 ms] Resolve mutations for :gradle:compileKotlin (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] :gradle:compileKotlin (Thread[#51,Execution worker,5,main]) started.
+[+2712 ms] > Task :gradle:compileKotlin UP-TO-DATE
+[  +12 ms] Caching disabled for task ':gradle:compileKotlin' because:
+[  +15 ms]   Build cache is disabled
+[   +3 ms] Skipping task ':gradle:compileKotlin' as it is up-to-date.
+[  +17 ms] Resolve mutations for :gradle:compileJava (Thread[#50,included builds,5,main]) started.
+[        ] :gradle:compileJava (Thread[#50,included builds,5,main]) started.
+[ +243 ms] > Task :gradle:compileJava NO-SOURCE
+[   +1 ms] Skipping task ':gradle:compileJava' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:compileGroovy (Thread[#50,included builds,5,main]) started.
+[        ] :gradle:compileGroovy (Thread[#50,included builds,5,main]) started.
+[        ] > Task :gradle:compileGroovy NO-SOURCE
+[        ] Skipping task ':gradle:compileGroovy' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:pluginDescriptors (Thread[#50,included builds,5,main]) started.
+[   +1 ms] :gradle:pluginDescriptors (Thread[#50,included builds,5,main]) started.
+[   +2 ms] > Task :gradle:pluginDescriptors UP-TO-DATE
+[   +1 ms] Caching disabled for task ':gradle:pluginDescriptors' because:
+[        ]   Build cache is disabled
+[   +4 ms]   Not worth caching
+[   +1 ms] Skipping task ':gradle:pluginDescriptors' as it is up-to-date.
+[   +1 ms] Resolve mutations for :gradle:processResources (Thread[#51,Execution worker,5,main]) started.
+[        ] :gradle:processResources (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :gradle:processResources UP-TO-DATE
+[        ] Caching disabled for task ':gradle:processResources' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:processResources' as it is up-to-date.
+[        ] Resolve mutations for :gradle:classes (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] :gradle:classes (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :gradle:classes UP-TO-DATE
+[        ] Skipping task ':gradle:classes' as it has no actions.
+[        ] Resolve mutations for :gradle:jar (Thread[#51,Execution worker,5,main]) started.
+[        ] :gradle:jar (Thread[#51,Execution worker,5,main]) started.
+[  +62 ms] > Task :gradle:jar UP-TO-DATE
+[   +6 ms] Caching disabled for task ':gradle:jar' because:
+[   +9 ms]   Build cache is disabled
+[   +5 ms]   Not worth caching
+[  +12 ms] Skipping task ':gradle:jar' as it is up-to-date.
+[+8503 ms] Settings evaluated using settings file 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\settings.gradle.kts'.
+[   +1 ms] Projects loaded. Root project using build file 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\build.gradle.kts'.
+[        ] Included projects: [root project 'android', project ':app', project ':path_provider_android', project ':permission_handler_android']
+[+2061 ms] > Configure project :
+[  +33 ms] Evaluating root project 'android' using build file 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\build.gradle.kts'.
+[+20580 ms] > Configure project :app
+[        ] Evaluating project ':app' using build file 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\build.gradle.kts'.
+[        ] Resolved plugin [id: 'com.android.application']
+[        ] Resolved plugin [id: 'kotlin-android']
+[        ] Resolved plugin [id: 'dev.flutter.flutter-gradle-plugin']
+[        ] Using default execution profile
+[        ] Using Kotlin Gradle Plugin gradle85 variant
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[   +4 ms] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[   +1 ms] C/C++: ndk.dir in local.properties is not set
+[   +1 ms] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[  +10 ms] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[   +4 ms] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[   +1 ms] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\akshi\AppData\Local\Android\sdk
+[+2036 ms] > Configure project :path_provider_android
+[   +2 ms] Evaluating project ':path_provider_android' using build file 'C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\android\build.gradle'.
+[+3659 ms] Using default execution profile
+[+4424 ms] > Configure project :permission_handler_android
+[        ] Evaluating project ':permission_handler_android' using build file 'C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-13.0.1\android\build.gradle'.
+[+6919 ms] Using default execution profile
+[ +412 ms] All projects evaluated.
+[        ] Task name matched 'assembleDebug'
+[        ] Selected primary task 'assembleDebug' from project :
+[+3275 ms] Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileDebugKotlin
+[+3426 ms] Tasks to be executed: [task ':app:DebugMinSdkCheck', task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:compileFlutterBuildDebug', task ':app:packJniLibsflutterBuildDebug', task ':path_provider_android:preBuild', task ':path_provider_android:preDebugBuild', task ':path_provider_android:writeDebugAarMetadata', task ':permission_handler_android:preBuild', task ':permission_handler_android:preDebugBuild', task ':permission_handler_android:writeDebugAarMetadata', task ':app:checkDebugAarMetadata', task ':app:cleanMergeDebugAssets', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':path_provider_android:mergeDebugShaders', task ':path_provider_android:compileDebugShaders', task ':path_provider_android:generateDebugAssets', task ':path_provider_android:mergeDebugAssets', task ':permission_handler_android:mergeDebugShaders', task ':permission_handler_android:compileDebugShaders', task ':permission_handler_android:generateDebugAssets', task ':permission_handler_android:mergeDebugAssets', task ':app:mergeDebugAssets', task ':app:copyFlutterAssetsDebug', task ':app:generateDebugResValues', task ':path_provider_android:generateDebugResValues', task ':path_provider_android:generateDebugResources', task ':path_provider_android:packageDebugResources', task ':permission_handler_android:generateDebugResValues', task ':permission_handler_android:generateDebugResources', task ':permission_handler_android:packageDebugResources', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':path_provider_android:extractDeepLinksDebug', task ':path_provider_android:processDebugManifest', task ':permission_handler_android:extractDeepLinksDebug', task ':permission_handler_android:processDebugManifest', task ':app:processDebugMainManifest', task ':app:outputDebugAppLinkSettings', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':path_provider_android:compileDebugLibraryResources', task ':path_provider_android:parseDebugLocalResources', task ':path_provider_android:generateDebugRFile', task ':permission_handler_android:compileDebugLibraryResources', task ':permission_handler_android:parseDebugLocalResources', task ':permission_handler_android:generateDebugRFile', task ':app:processDebugResources', task ':path_provider_android:javaPreCompileDebug', task ':path_provider_android:compileDebugJavaWithJavac', task ':path_provider_android:bundleLibCompileToJarDebug', task ':permission_handler_android:javaPreCompileDebug', task ':permission_handler_android:compileDebugJavaWithJavac', task ':permission_handler_android:bundleLibCompileToJarDebug', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:compressDebugAssets', task ':path_provider_android:bundleLibRuntimeToJarDebug', task ':permission_handler_android:bundleLibRuntimeToJarDebug', task ':app:desugarDebugFileDependencies', task ':app:dexBuilderDebug', task ':app:mergeDebugGlobalSynthetics', task ':app:processDebugJavaRes', task ':path_provider_android:processDebugJavaRes', task ':permission_handler_android:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:mergeExtDexDebug', task ':path_provider_android:bundleLibRuntimeToDirDebug', task ':permission_handler_android:bundleLibRuntimeToDirDebug', task ':app:mergeLibDexDebug', task ':app:mergeProjectDexDebug', task ':app:configureCMakeDebug[arm64-v8a]', task ':app:buildCMakeDebug[arm64-v8a]', task ':app:configureCMakeDebug[armeabi-v7a]', task ':app:buildCMakeDebug[armeabi-v7a]', task ':app:configureCMakeDebug[x86_64]', task ':app:buildCMakeDebug[x86_64]', task ':app:mergeDebugJniLibFolders', task ':path_provider_android:mergeDebugJniLibFolders', task ':path_provider_android:mergeDebugNativeLibs', task ':path_provider_android:copyDebugJniLibsProjectOnly', task ':permission_handler_android:mergeDebugJniLibFolders', task ':permission_handler_android:mergeDebugNativeLibs', task ':permission_handler_android:copyDebugJniLibsProjectOnly', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug', task ':path_provider_android:stripDebugDebugSymbols', task ':path_provider_android:copyDebugJniLibsProjectAndLocalJars', task ':path_provider_android:extractDebugAnnotations', task ':path_provider_android:extractDeepLinksForAarDebug', task ':path_provider_android:mergeDebugGeneratedProguardFiles', task ':path_provider_android:mergeDebugConsumerProguardFiles', task ':path_provider_android:prepareDebugArtProfile', task ':path_provider_android:prepareLintJarForPublish', task ':path_provider_android:mergeDebugJavaResource', task ':path_provider_android:syncDebugLibJars', task ':path_provider_android:bundleDebugAar', task ':path_provider_android:assembleDebug', task ':permission_handler_android:stripDebugDebugSymbols', task ':permission_handler_android:copyDebugJniLibsProjectAndLocalJars', task ':permission_handler_android:extractDebugAnnotations', task ':permission_handler_android:extractDeepLinksForAarDebug', task ':permission_handler_android:mergeDebugGeneratedProguardFiles', task ':permission_handler_android:mergeDebugConsumerProguardFiles', task ':permission_handler_android:prepareDebugArtProfile', task ':permission_handler_android:prepareLintJarForPublish', task ':permission_handler_android:mergeDebugJavaResource', task ':permission_handler_android:syncDebugLibJars', task ':permission_handler_android:bundleDebugAar', task ':permission_handler_android:assembleDebug']
+[   +2 ms] Tasks that were excluded: []
+[        ] work action Parameters of IdentityTransform (Thread[#50,included builds,5,main]) started.
+[        ] work action Parameters of DexingNoClasspathTransform (Thread[#50,included builds,5,main]) started.
+[        ] work action Parameters of DexingOutputSplitTransform (Thread[#50,included builds,5,main]) started.
+[        ] work action Parameters of ClassesDirToClassesTransform (Thread[#50,included builds,5,main]) started.
+[        ] work action Parameters of DexingOutputSplitTransform (Thread[#50,included builds,5,main]) started.
+[        ] Resolve mutations for :app:DebugMinSdkCheck (Thread[#50,included builds,5,main]) started.
+[        ] :app:DebugMinSdkCheck (Thread[#50,included builds,5,main]) started.
+[  +83 ms] > Task :app:DebugMinSdkCheck
+[   +2 ms] Caching disabled for task ':app:DebugMinSdkCheck' because:
+[   +2 ms]   Build cache is disabled
+[        ] Task ':app:DebugMinSdkCheck' is not up-to-date because:
+[        ]   Task has not declared any outputs despite executing actions.
+[   +8 ms] Resolve mutations for :app:preBuild (Thread[#50,included builds,5,main]) started.
+[   +1 ms] :app:preBuild (Thread[#50,included builds,5,main]) started.
+[  +12 ms] > Task :app:preBuild UP-TO-DATE
+[   +1 ms] Skipping task ':app:preBuild' as it has no actions.
+[   +1 ms] Resolve mutations for :app:preDebugBuild (Thread[#50,included builds,5,main]) started.
+[   +1 ms] :app:preDebugBuild (Thread[#50,included builds,5,main]) started.
+[   +1 ms] > Task :app:preDebugBuild UP-TO-DATE
+[  +11 ms] Skipping task ':app:preDebugBuild' as it has no actions.
+[   +3 ms] Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[#50,included builds,5,main]) started.
+[  +16 ms] :app:mergeDebugNativeDebugMetadata (Thread[#50,included builds,5,main]) started.
+[  +16 ms] > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+[        ] Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+[        ] Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[#50,included builds,5,main]) started.
+[        ] :app:checkKotlinGradlePluginConfigurationErrors (Thread[#50,included builds,5,main]) started.
+[        ] > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[        ] Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+[        ] Resolve mutations for :app:compileFlutterBuildDebug (Thread[#50,included builds,5,main]) started.
+[        ] :app:compileFlutterBuildDebug (Thread[#50,included builds,5,main]) started.
+[+2034 ms] > Task :app:compileFlutterBuildDebug
+[   +1 ms] Caching disabled for task ':app:compileFlutterBuildDebug' because:
+[   +1 ms]   Build cache is disabled
+[   +1 ms]   Caching has not been enabled for the task
+[   +9 ms] Task ':app:compileFlutterBuildDebug' is not up-to-date because:
+[   +1 ms]   Value of input property 'verbose' has changed for task ':app:compileFlutterBuildDebug'
+[        ] Starting process 'command 'C:\Users\akshi\FlutterDEV\SDK\flutter\bin\flutter.bat''. Working directory: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android Command: C:\Users\akshi\FlutterDEV\SDK\flutter\bin\flutter.bat --verbose assemble --no-version-check --depfile C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\intermediates\flutter\debug/flutter_build.d --output C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\intermediates\flutter\debug -dTargetFile=C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\lib\main.dart -dTargetPlatform=android -dBuildMode=debug -dTrackWidgetCreation=true --DartDefines=RkxVVFRFUl9WRVJTSU9OPTMuMzguOQ==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049NjczMjNkZTI4NQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049NTg3YzE4Zjg3Mw==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMC44 -dFlavor= -dAndroidArchs=android-arm64 -dMinSdkVersion=24 debug_android_application
+[ +252 ms] Successfully started process 'command 'C:\Users\akshi\FlutterDEV\SDK\flutter\bin\flutter.bat''
+[+12032 ms] [+4579 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[   +7 ms] [   +9 ms] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[   +3 ms] [   +1 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[  +13 ms] [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [   +3 ms] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [   +2 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [   +3 ms] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[  +27 ms] [   +6 ms] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[   +1 ms] [   +5 ms] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[ +132 ms] [ +108 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] [   +9 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[   +1 ms] [   +1 ms] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [   +2 ms] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [  +23 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [   +2 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[   +1 ms] [   +1 ms] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +364 ms] [ +292 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] [  +18 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[   +5 ms] [   +1 ms] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [  +10 ms] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[ +282 ms] [ +351 ms] Initializing file store
+[ +297 ms] [ +264 ms] Done initializing file store
+[+1304 ms] [+1267 ms] Skipping target: dart_build
+[  +20 ms] [   +9 ms] Skipping target: gen_dart_plugin_registrant
+[  +11 ms] [   +3 ms] Skipping target: gen_localizations
+[   +1 ms] [  +70 ms] Skipping target: install_code_assets
+[+13046 ms] [+12958 ms] Skipping target: kernel_snapshot_program
+[+2154 ms] [+2230 ms] Skipping target: debug_android_application
+[        ] [   +2 ms] Persisting file store
+[   +7 ms] [  +38 ms] Done persisting file store
+[  +85 ms] [  +63 ms] build succeeded.
+[   +1 ms] [  +34 ms] "flutter assemble" took 17,775ms.
+[ +388 ms] [ +405 ms] Running 1 shutdown hook
+[   +1 ms] [   +2 ms] Shutdown hooks complete
+[ +280 ms] [ +280 ms] exiting with code 0
+[ +351 ms] Resolve mutations for :app:packJniLibsflutterBuildDebug (Thread[#50,included builds,5,main]) started.
+[   +1 ms] :app:packJniLibsflutterBuildDebug (Thread[#50,included builds,5,main]) started.
+[   +1 ms] > Task :app:packJniLibsflutterBuildDebug UP-TO-DATE
+[   +1 ms] Caching disabled for task ':app:packJniLibsflutterBuildDebug' because:
+[  +11 ms]   Build cache is disabled
+[   +1 ms]   Not worth caching
+[   +1 ms] Skipping task ':app:packJniLibsflutterBuildDebug' as it is up-to-date.
+[   +1 ms] Resolve mutations for :path_provider_android:preBuild (Thread[#50,included builds,5,main]) started.
+[ +245 ms] :path_provider_android:preBuild (Thread[#50,included builds,5,main]) started.
+[   +2 ms] > Task :path_provider_android:preBuild UP-TO-DATE
+[        ] Skipping task ':path_provider_android:preBuild' as it has no actions.
+[   +1 ms] Resolve mutations for :path_provider_android:preDebugBuild (Thread[#51,Execution worker,5,main]) started.
+[        ] :path_provider_android:preDebugBuild (Thread[#51,Execution worker,5,main]) started.
+[  +13 ms] > Task :path_provider_android:preDebugBuild UP-TO-DATE
+[   +1 ms] Skipping task ':path_provider_android:preDebugBuild' as it has no actions.
+[        ] Resolve mutations for :path_provider_android:writeDebugAarMetadata (Thread[#51,Execution worker,5,main]) started.
+[  +64 ms] :path_provider_android:writeDebugAarMetadata (Thread[#51,Execution worker,5,main]) started.
+[  +34 ms] > Task :path_provider_android:writeDebugAarMetadata UP-TO-DATE
+[  +15 ms] Caching disabled for task ':path_provider_android:writeDebugAarMetadata' because:
+[   +3 ms]   Build cache is disabled
+[   +9 ms]   Caching has been disabled for the task
+[   +5 ms] Skipping task ':path_provider_android:writeDebugAarMetadata' as it is up-to-date.
+[   +1 ms] work action resolve aar-metadata.properties (project :path_provider_android) (Thread[#51,Execution worker,5,main]) started.
+[        ] Resolve mutations for :permission_handler_android:preBuild (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:preBuild (Thread[#51,Execution worker,5,main]) started.
+[  +28 ms] > Task :permission_handler_android:preBuild UP-TO-DATE
+[   +2 ms] Skipping task ':permission_handler_android:preBuild' as it has no actions.
+[   +1 ms] Resolve mutations for :permission_handler_android:preDebugBuild (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:preDebugBuild (Thread[#51,Execution worker,5,main]) started.
+[  +11 ms] > Task :permission_handler_android:preDebugBuild UP-TO-DATE
+[        ] Skipping task ':permission_handler_android:preDebugBuild' as it has no actions.
+[        ] Resolve mutations for :permission_handler_android:writeDebugAarMetadata (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:writeDebugAarMetadata (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :permission_handler_android:writeDebugAarMetadata UP-TO-DATE
+[        ] Caching disabled for task ':permission_handler_android:writeDebugAarMetadata' because:
+[        ]   Build cache is disabled
+[  +47 ms]   Caching has been disabled for the task
+[        ] Skipping task ':permission_handler_android:writeDebugAarMetadata' as it is up-to-date.
+[        ] work action resolve aar-metadata.properties (project :permission_handler_android) (Thread[#51,Execution worker,5,main]) started.
+[        ] Resolve mutations for :app:checkDebugAarMetadata (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:checkDebugAarMetadata (Thread[#51,Execution worker,5,main]) started.
+[+1768 ms] > Task :app:checkDebugAarMetadata UP-TO-DATE
+[        ] Caching disabled for task ':app:checkDebugAarMetadata' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+[        ] Resolve mutations for :app:cleanMergeDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:cleanMergeDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[ +133 ms] > Task :app:cleanMergeDebugAssets
+[        ] Caching disabled for task ':app:cleanMergeDebugAssets' because:
+[        ]   Build cache is disabled
+[        ] Task ':app:cleanMergeDebugAssets' is not up-to-date because:
+[        ]   Task has not declared any outputs despite executing actions.
+[        ] Resolve mutations for :app:mergeDebugShaders (Thread[#51,Execution worker,5,main]) started.
+[   +4 ms] :app:mergeDebugShaders (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :app:mergeDebugShaders UP-TO-DATE
+[        ] Caching disabled for task ':app:mergeDebugShaders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':app:mergeDebugShaders' as it is up-to-date.
+[   +2 ms] Resolve mutations for :app:compileDebugShaders (Thread[#50,included builds,5,main]) started.
+[   +3 ms] :app:compileDebugShaders (Thread[#50,included builds,5,main]) started.
+[   +1 ms] > Task :app:compileDebugShaders NO-SOURCE
+[        ] Skipping task ':app:compileDebugShaders' as it has no source files and no previous output files.
+[        ] Resolve mutations for :app:generateDebugAssets (Thread[#50,included builds,5,main]) started.
+[        ] :app:generateDebugAssets (Thread[#50,included builds,5,main]) started.
+[        ] > Task :app:generateDebugAssets UP-TO-DATE
+[        ] Skipping task ':app:generateDebugAssets' as it has no actions.
+[   +4 ms] Resolve mutations for :path_provider_android:mergeDebugShaders (Thread[#50,included builds,5,main]) started.
+[   +2 ms] :path_provider_android:mergeDebugShaders (Thread[#50,included builds,5,main]) started.
+[   +4 ms] > Task :path_provider_android:mergeDebugShaders UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:mergeDebugShaders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':path_provider_android:mergeDebugShaders' as it is up-to-date.
+[        ] Resolve mutations for :path_provider_android:compileDebugShaders (Thread[#51,Execution worker,5,main]) started.
+[        ] :path_provider_android:compileDebugShaders (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :path_provider_android:compileDebugShaders NO-SOURCE
+[        ] Skipping task ':path_provider_android:compileDebugShaders' as it has no source files and no previous output files.
+[        ] Resolve mutations for :path_provider_android:generateDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[        ] :path_provider_android:generateDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :path_provider_android:generateDebugAssets UP-TO-DATE
+[        ] Skipping task ':path_provider_android:generateDebugAssets' as it has no actions.
+[   +5 ms] Resolve mutations for :path_provider_android:mergeDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] :path_provider_android:mergeDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[   +2 ms] > Task :path_provider_android:mergeDebugAssets UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:mergeDebugAssets' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':path_provider_android:mergeDebugAssets' as it is up-to-date.
+[        ] work action resolve mergeDebugAssets (project :path_provider_android) (Thread[#51,Execution worker,5,main]) started.
+[        ] Resolve mutations for :permission_handler_android:mergeDebugShaders (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:mergeDebugShaders (Thread[#51,Execution worker,5,main]) started.
+[ +203 ms] > Task :permission_handler_android:mergeDebugShaders UP-TO-DATE
+[  +12 ms] Caching disabled for task ':permission_handler_android:mergeDebugShaders' because:
+[   +1 ms]   Build cache is disabled
+[   +1 ms]   Simple merging task
+[   +1 ms] Skipping task ':permission_handler_android:mergeDebugShaders' as it is up-to-date.
+[   +1 ms] Resolve mutations for :permission_handler_android:compileDebugShaders (Thread[#50,included builds,5,main]) started.
+[  +11 ms] :permission_handler_android:compileDebugShaders (Thread[#50,included builds,5,main]) started.
+[   +1 ms] > Task :permission_handler_android:compileDebugShaders NO-SOURCE
+[  +15 ms] Skipping task ':permission_handler_android:compileDebugShaders' as it has no source files and no previous output files.
+[   +1 ms] Resolve mutations for :permission_handler_android:generateDebugAssets (Thread[#50,included builds,5,main]) started.
+[   +1 ms] :permission_handler_android:generateDebugAssets (Thread[#50,included builds,5,main]) started.
+[   +1 ms] > Task :permission_handler_android:generateDebugAssets UP-TO-DATE
+[   +1 ms] Skipping task ':permission_handler_android:generateDebugAssets' as it has no actions.
+[  +12 ms] Resolve mutations for :permission_handler_android:mergeDebugAssets (Thread[#50,included builds,5,main]) started.
+[   +2 ms] :permission_handler_android:mergeDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :permission_handler_android:mergeDebugAssets UP-TO-DATE
+[  +11 ms] Caching disabled for task ':permission_handler_android:mergeDebugAssets' because:
+[   +1 ms]   Build cache is disabled
+[   +1 ms]   Simple merging task
+[   +1 ms] Skipping task ':permission_handler_android:mergeDebugAssets' as it is up-to-date.
+[   +1 ms] work action resolve mergeDebugAssets (project :permission_handler_android) (Thread[#51,Execution worker,5,main]) started.
+[   +5 ms] Resolve mutations for :app:mergeDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] :app:mergeDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[ +594 ms] > Task :app:mergeDebugAssets
+[        ] Caching disabled for task ':app:mergeDebugAssets' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':app:mergeDebugAssets' is not up-to-date because:
+[  +10 ms]   Output property 'outputDir' file C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\intermediates\assets\debug\mergeDebugAssets has been removed.
+[   +1 ms] The input changes require a full rebuild for incremental task ':app:mergeDebugAssets'.
+[        ] Resolve mutations for :app:copyFlutterAssetsDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:copyFlutterAssetsDebug (Thread[#51,Execution worker,5,main]) started.
+[+1004 ms] > Task :app:copyFlutterAssetsDebug
+[   +1 ms] Caching disabled for task ':app:copyFlutterAssetsDebug' because:
+[  +11 ms]   Build cache is disabled
+[   +1 ms]   Not worth caching
+[        ] Task ':app:copyFlutterAssetsDebug' is not up-to-date because:
+[        ]   Output property 'destinationDir' file C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\intermediates\assets\debug\mergeDebugAssets\flutter_assets has been removed.
+[        ]   Output property 'destinationDir' file C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\intermediates\assets\debug\mergeDebugAssets\flutter_assets\AssetManifest.bin has been removed.
+[        ]   Output property 'destinationDir' file C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\intermediates\assets\debug\mergeDebugAssets\flutter_assets\FontManifest.json has been removed.
+[        ]   and more...
+[  +10 ms] Resolve mutations for :app:generateDebugResValues (Thread[#51,Execution worker,5,main]) started.
+[   +2 ms] :app:generateDebugResValues (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :app:generateDebugResValues UP-TO-DATE
+[        ] Caching disabled for task ':app:generateDebugResValues' because:
+[        ]   Build cache is disabled
+[   +1 ms] Skipping task ':app:generateDebugResValues' as it is up-to-date.
+[  +12 ms] Resolve mutations for :path_provider_android:generateDebugResValues (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] :path_provider_android:generateDebugResValues (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :path_provider_android:generateDebugResValues UP-TO-DATE
+[   +1 ms] Caching disabled for task ':path_provider_android:generateDebugResValues' because:
+[  +11 ms]   Build cache is disabled
+[   +1 ms] Skipping task ':path_provider_android:generateDebugResValues' as it is up-to-date.
+[   +1 ms] Resolve mutations for :path_provider_android:generateDebugResources (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] :path_provider_android:generateDebugResources (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :path_provider_android:generateDebugResources UP-TO-DATE
+[  +12 ms] Caching disabled for task ':path_provider_android:generateDebugResources' because:
+[   +1 ms]   Build cache is disabled
+[   +1 ms] Skipping task ':path_provider_android:generateDebugResources' as it is up-to-date.
+[   +1 ms] Resolve mutations for :path_provider_android:packageDebugResources (Thread[#51,Execution worker,5,main]) started.
+[  +13 ms] :path_provider_android:packageDebugResources (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :path_provider_android:packageDebugResources UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:packageDebugResources' because:
+[        ]   Build cache is disabled
+[  +11 ms] Skipping task ':path_provider_android:packageDebugResources' as it is up-to-date.
+[   +1 ms] work action resolve packageDebugResources (project :path_provider_android) (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] Resolve mutations for :permission_handler_android:generateDebugResValues (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:generateDebugResValues (Thread[#51,Execution worker,5,main]) started.
+[   +2 ms] > Task :permission_handler_android:generateDebugResValues UP-TO-DATE
+[  +12 ms] Caching disabled for task ':permission_handler_android:generateDebugResValues' because:
+[   +1 ms]   Build cache is disabled
+[        ] Skipping task ':permission_handler_android:generateDebugResValues' as it is up-to-date.
+[   +1 ms] Resolve mutations for :permission_handler_android:generateDebugResources (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:generateDebugResources (Thread[#51,Execution worker,5,main]) started.
+[  +79 ms] > Task :permission_handler_android:generateDebugResources UP-TO-DATE
+[   +1 ms] Caching disabled for task ':permission_handler_android:generateDebugResources' because:
+[        ]   Build cache is disabled
+[   +1 ms] Skipping task ':permission_handler_android:generateDebugResources' as it is up-to-date.
+[   +1 ms] Resolve mutations for :permission_handler_android:packageDebugResources (Thread[#50,included builds,5,main]) started.
+[  +12 ms] :permission_handler_android:packageDebugResources (Thread[#50,included builds,5,main]) started.
+[ +153 ms] > Task :permission_handler_android:packageDebugResources UP-TO-DATE
+[   +1 ms] Caching disabled for task ':permission_handler_android:packageDebugResources' because:
+[  +12 ms]   Build cache is disabled
+[   +1 ms] Skipping task ':permission_handler_android:packageDebugResources' as it is up-to-date.
+[   +1 ms] work action resolve packageDebugResources (project :permission_handler_android) (Thread[#50,included builds,5,main]) started.
+[   +1 ms] Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#50,included builds,5,main]) started.
+[   +1 ms] :app:mapDebugSourceSetPaths (Thread[#50,included builds,5,main]) started.
+[ +384 ms] > Task :app:mapDebugSourceSetPaths UP-TO-DATE
+[   +1 ms] Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+[   +2 ms]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+[        ] Resolve mutations for :app:generateDebugResources (Thread[#50,included builds,5,main]) started.
+[        ] :app:generateDebugResources (Thread[#50,included builds,5,main]) started.
+[   +1 ms] > Task :app:generateDebugResources UP-TO-DATE
+[        ] Caching disabled for task ':app:generateDebugResources' because:
+[   +1 ms]   Build cache is disabled
+[        ] Skipping task ':app:generateDebugResources' as it is up-to-date.
+[        ] Resolve mutations for :app:mergeDebugResources (Thread[#50,included builds,5,main]) started.
+[        ] :app:mergeDebugResources (Thread[#50,included builds,5,main]) started.
+[ +168 ms] > Task :app:mergeDebugResources UP-TO-DATE
+[   +1 ms] Caching disabled for task ':app:mergeDebugResources' because:
+[        ]   Build cache is disabled
+[   +1 ms] Skipping task ':app:mergeDebugResources' as it is up-to-date.
+[  +10 ms] Resolve mutations for :app:packageDebugResources (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:packageDebugResources (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :app:packageDebugResources UP-TO-DATE
+[   +2 ms] Caching disabled for task ':app:packageDebugResources' because:
+[  +27 ms]   Build cache is disabled
+[  +18 ms] Skipping task ':app:packageDebugResources' as it is up-to-date.
+[   +1 ms] Resolve mutations for :app:parseDebugLocalResources (Thread[#50,included builds,5,main]) started.
+[   +1 ms] :app:parseDebugLocalResources (Thread[#50,included builds,5,main]) started.
+[   +1 ms] > Task :app:parseDebugLocalResources UP-TO-DATE
+[        ] Caching disabled for task ':app:parseDebugLocalResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+[        ] Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#50,included builds,5,main]) started.
+[        ] :app:createDebugCompatibleScreenManifests (Thread[#50,included builds,5,main]) started.
+[   +3 ms] > Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+[        ] Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+[        ] Resolve mutations for :app:extractDeepLinksDebug (Thread[#50,included builds,5,main]) started.
+[        ] :app:extractDeepLinksDebug (Thread[#50,included builds,5,main]) started.
+[        ] > Task :app:extractDeepLinksDebug UP-TO-DATE
+[        ] Caching disabled for task ':app:extractDeepLinksDebug' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+[        ] Resolve mutations for :path_provider_android:extractDeepLinksDebug (Thread[#50,included builds,5,main]) started.
+[        ] :path_provider_android:extractDeepLinksDebug (Thread[#50,included builds,5,main]) started.
+[   +2 ms] > Task :path_provider_android:extractDeepLinksDebug UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:extractDeepLinksDebug' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':path_provider_android:extractDeepLinksDebug' as it is up-to-date.
+[        ] work action resolve navigation.json (project :path_provider_android) (Thread[#50,included builds,5,main]) started.
+[        ] Resolve mutations for :path_provider_android:processDebugManifest (Thread[#50,included builds,5,main]) started.
+[        ] :path_provider_android:processDebugManifest (Thread[#50,included builds,5,main]) started.
+[        ] > Task :path_provider_android:processDebugManifest UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:processDebugManifest' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':path_provider_android:processDebugManifest' as it is up-to-date.
+[        ] work action resolve AndroidManifest.xml (project :path_provider_android) (Thread[#50,included builds,5,main]) started.
+[        ] Resolve mutations for :permission_handler_android:extractDeepLinksDebug (Thread[#50,included builds,5,main]) started.
+[        ] :permission_handler_android:extractDeepLinksDebug (Thread[#50,included builds,5,main]) started.
+[  +30 ms] > Task :permission_handler_android:extractDeepLinksDebug UP-TO-DATE
+[   +1 ms] Caching disabled for task ':permission_handler_android:extractDeepLinksDebug' because:
+[   +1 ms]   Build cache is disabled
+[   +1 ms] Skipping task ':permission_handler_android:extractDeepLinksDebug' as it is up-to-date.
+[   +1 ms] work action resolve navigation.json (project :permission_handler_android) (Thread[#50,included builds,5,main]) started.
+[        ] Resolve mutations for :permission_handler_android:processDebugManifest (Thread[#50,included builds,5,main]) started.
+[        ] :permission_handler_android:processDebugManifest (Thread[#50,included builds,5,main]) started.
+[   +1 ms] > Task :permission_handler_android:processDebugManifest UP-TO-DATE
+[   +3 ms] Caching disabled for task ':permission_handler_android:processDebugManifest' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':permission_handler_android:processDebugManifest' as it is up-to-date.
+[   +4 ms] work action resolve AndroidManifest.xml (project :permission_handler_android) (Thread[#50,included builds,5,main]) started.
+[   +1 ms] Resolve mutations for :app:processDebugMainManifest (Thread[#50,included builds,5,main]) started.
+[   +1 ms] :app:processDebugMainManifest (Thread[#50,included builds,5,main]) started.
+[ +338 ms] > Task :app:processDebugMainManifest UP-TO-DATE
+[   +9 ms] Caching disabled for task ':app:processDebugMainManifest' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+[        ] Resolve mutations for :app:outputDebugAppLinkSettings (Thread[#50,included builds,5,main]) started.
+[  +19 ms] :app:outputDebugAppLinkSettings (Thread[#50,included builds,5,main]) started.
+[        ] > Task :app:outputDebugAppLinkSettings UP-TO-DATE
+[        ] Caching disabled for task ':app:outputDebugAppLinkSettings' because:
+[        ]   Build cache is disabled
+[        ]   Caching has not been enabled for the task
+[        ] Skipping task ':app:outputDebugAppLinkSettings' as it is up-to-date.
+[        ] Resolve mutations for :app:processDebugManifest (Thread[#50,included builds,5,main]) started.
+[        ] :app:processDebugManifest (Thread[#50,included builds,5,main]) started.
+[        ] > Task :app:processDebugManifest UP-TO-DATE
+[        ] Caching disabled for task ':app:processDebugManifest' because:
+[        ]   Build cache is disabled
+[   +3 ms] Skipping task ':app:processDebugManifest' as it is up-to-date.
+[        ] Resolve mutations for :app:processDebugManifestForPackage (Thread[#50,included builds,5,main]) started.
+[        ] :app:processDebugManifestForPackage (Thread[#50,included builds,5,main]) started.
+[        ] > Task :app:processDebugManifestForPackage UP-TO-DATE
+[        ] Custom actions are attached to task ':app:processDebugManifestForPackage'.
+[        ] Caching disabled for task ':app:processDebugManifestForPackage' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+[        ] Resolve mutations for :path_provider_android:compileDebugLibraryResources (Thread[#50,included builds,5,main]) started.
+[        ] :path_provider_android:compileDebugLibraryResources (Thread[#50,included builds,5,main]) started.
+[        ] > Task :path_provider_android:compileDebugLibraryResources UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:compileDebugLibraryResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':path_provider_android:compileDebugLibraryResources' as it is up-to-date.
+[        ] work action resolve out (project :path_provider_android) (Thread[#50,included builds,5,main]) started.
+[        ] Resolve mutations for :path_provider_android:parseDebugLocalResources (Thread[#50,included builds,5,main]) started.
+[        ] :path_provider_android:parseDebugLocalResources (Thread[#50,included builds,5,main]) started.
+[ +121 ms] > Task :path_provider_android:parseDebugLocalResources UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:parseDebugLocalResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':path_provider_android:parseDebugLocalResources' as it is up-to-date.
+[        ] Resolve mutations for :path_provider_android:generateDebugRFile (Thread[#51,Execution worker,5,main]) started.
+[        ] :path_provider_android:generateDebugRFile (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :path_provider_android:generateDebugRFile UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:generateDebugRFile' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':path_provider_android:generateDebugRFile' as it is up-to-date.
+[        ] work action resolve package-aware-r.txt (project :path_provider_android) (Thread[#51,Execution worker,5,main]) started.
+[   +2 ms] Resolve mutations for :permission_handler_android:compileDebugLibraryResources (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:compileDebugLibraryResources (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :permission_handler_android:compileDebugLibraryResources UP-TO-DATE
+[        ] Caching disabled for task ':permission_handler_android:compileDebugLibraryResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':permission_handler_android:compileDebugLibraryResources' as it is up-to-date.
+[        ] work action resolve out (project :permission_handler_android) (Thread[#51,Execution worker,5,main]) started.
+[        ] Resolve mutations for :permission_handler_android:parseDebugLocalResources (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:parseDebugLocalResources (Thread[#51,Execution worker,5,main]) started.
+[  +59 ms] > Task :permission_handler_android:parseDebugLocalResources UP-TO-DATE
+[   +9 ms] Caching disabled for task ':permission_handler_android:parseDebugLocalResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':permission_handler_android:parseDebugLocalResources' as it is up-to-date.
+[        ] Resolve mutations for :permission_handler_android:generateDebugRFile (Thread[#50,included builds,5,main]) started.
+[        ] :permission_handler_android:generateDebugRFile (Thread[#50,included builds,5,main]) started.
+[ +283 ms] > Task :permission_handler_android:generateDebugRFile UP-TO-DATE
+[        ] Caching disabled for task ':permission_handler_android:generateDebugRFile' because:
+[        ]   Build cache is disabled
+[   +1 ms] Skipping task ':permission_handler_android:generateDebugRFile' as it is up-to-date.
+[   +2 ms] work action resolve package-aware-r.txt (project :permission_handler_android) (Thread[#50,included builds,5,main]) started.
+[        ] Resolve mutations for :app:processDebugResources (Thread[#50,included builds,5,main]) started.
+[        ] :app:processDebugResources (Thread[#50,included builds,5,main]) started.
+[ +315 ms] > Task :app:processDebugResources UP-TO-DATE
+[   +1 ms] Caching disabled for task ':app:processDebugResources' because:
+[  +10 ms]   Build cache is disabled
+[   +2 ms] Skipping task ':app:processDebugResources' as it is up-to-date.
+[   +1 ms] Resolve mutations for :path_provider_android:javaPreCompileDebug (Thread[#50,included builds,5,main]) started.
+[   +1 ms] :path_provider_android:javaPreCompileDebug (Thread[#50,included builds,5,main]) started.
+[   +6 ms] > Task :path_provider_android:javaPreCompileDebug UP-TO-DATE
+[   +1 ms] Caching disabled for task ':path_provider_android:javaPreCompileDebug' because:
+[   +1 ms]   Build cache is disabled
+[        ] Skipping task ':path_provider_android:javaPreCompileDebug' as it is up-to-date.
+[   +2 ms] Resolve mutations for :path_provider_android:compileDebugJavaWithJavac (Thread[#50,included builds,5,main]) started.
+[ +103 ms] :path_provider_android:compileDebugJavaWithJavac (Thread[#50,included builds,5,main]) started.
+[ +353 ms] > Task :path_provider_android:compileDebugJavaWithJavac UP-TO-DATE
+[   +1 ms] Custom actions are attached to task ':path_provider_android:compileDebugJavaWithJavac'.
+[  +12 ms] Caching disabled for task ':path_provider_android:compileDebugJavaWithJavac' because:
+[   +1 ms]   Build cache is disabled
+[        ] Skipping task ':path_provider_android:compileDebugJavaWithJavac' as it is up-to-date.
+[        ] No compile result for :path_provider_android:compileDebugJavaWithJavac
+[   +1 ms] No compile result for :path_provider_android:compileDebugJavaWithJavac
+[  +11 ms] Resolve mutations for :path_provider_android:bundleLibCompileToJarDebug (Thread[#50,included builds,5,main]) started.
+[   +1 ms] :path_provider_android:bundleLibCompileToJarDebug (Thread[#50,included builds,5,main]) started.
+[   +2 ms] > Task :path_provider_android:bundleLibCompileToJarDebug UP-TO-DATE
+[   +1 ms] Caching disabled for task ':path_provider_android:bundleLibCompileToJarDebug' because:
+[   +8 ms]   Build cache is disabled
+[   +2 ms]   Simple merging task
+[   +1 ms] Skipping task ':path_provider_android:bundleLibCompileToJarDebug' as it is up-to-date.
+[        ] work action resolve classes.jar (project :path_provider_android) (Thread[#51,Execution worker,5,main]) started.
+[        ] Resolve mutations for :permission_handler_android:javaPreCompileDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:javaPreCompileDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :permission_handler_android:javaPreCompileDebug UP-TO-DATE
+[        ] Caching disabled for task ':permission_handler_android:javaPreCompileDebug' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':permission_handler_android:javaPreCompileDebug' as it is up-to-date.
+[        ] Resolve mutations for :permission_handler_android:compileDebugJavaWithJavac (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:compileDebugJavaWithJavac (Thread[#51,Execution worker,5,main]) started.
+[ +269 ms] > Task :permission_handler_android:compileDebugJavaWithJavac UP-TO-DATE
+[  +10 ms] Custom actions are attached to task ':permission_handler_android:compileDebugJavaWithJavac'.
+[  +17 ms] Caching disabled for task ':permission_handler_android:compileDebugJavaWithJavac' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':permission_handler_android:compileDebugJavaWithJavac' as it is up-to-date.
+[   +2 ms] No compile result for :permission_handler_android:compileDebugJavaWithJavac
+[   +9 ms] No compile result for :permission_handler_android:compileDebugJavaWithJavac
+[   +2 ms] Resolve mutations for :permission_handler_android:bundleLibCompileToJarDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:bundleLibCompileToJarDebug (Thread[#51,Execution worker,5,main]) started.
+[  +44 ms] > Task :permission_handler_android:bundleLibCompileToJarDebug UP-TO-DATE
+[   +4 ms] Caching disabled for task ':permission_handler_android:bundleLibCompileToJarDebug' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':permission_handler_android:bundleLibCompileToJarDebug' as it is up-to-date.
+[        ] work action resolve classes.jar (project :permission_handler_android) (Thread[#50,included builds,5,main]) started.
+[        ] Resolve mutations for :app:compileDebugKotlin (Thread[#50,included builds,5,main]) started.
+[        ] :app:compileDebugKotlin (Thread[#50,included builds,5,main]) started.
+[+2086 ms] > Task :app:compileDebugKotlin
+[   +1 ms] Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileDebugAndroidTestKotlin
+[        ] Caching disabled for task ':app:compileDebugKotlin' because:
+[        ]   Build cache is disabled
+[   +1 ms] Task ':app:compileDebugKotlin' is not up-to-date because:
+[   +1 ms]   Task has failed previously.
+[  +10 ms] The input changes require a full rebuild for incremental task ':app:compileDebugKotlin'.
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[   +4 ms] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\kotlin', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] file or directory 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\debug\java', not found
+[        ] Kotlin source files: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\main\kotlin\com\example\wiztree_android\MainActivity.kt
+[        ] Java source files: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[        ] Script source files: 
+[        ] Script file extensions: 
+[        ] Using Kotlin/JVM incremental compilation
+[        ] [KOTLIN] Kotlin compilation 'jdkHome' argument: null
+[+1342 ms] Resolve mutations for :app:javaPreCompileDebug (Thread[#51,Execution worker,5,main]) started.
+[  +13 ms] :app:javaPreCompileDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :app:javaPreCompileDebug UP-TO-DATE
+[        ] Caching disabled for task ':app:javaPreCompileDebug' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':app:javaPreCompileDebug' as it is up-to-date.
+[        ] Resolve mutations for :app:compressDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:compressDebugAssets (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :app:compressDebugAssets UP-TO-DATE
+[        ] Caching disabled for task ':app:compressDebugAssets' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':app:compressDebugAssets' as it is up-to-date.
+[        ] Resolve mutations for :path_provider_android:bundleLibRuntimeToJarDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] :path_provider_android:bundleLibRuntimeToJarDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :path_provider_android:bundleLibRuntimeToJarDebug UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:bundleLibRuntimeToJarDebug' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':path_provider_android:bundleLibRuntimeToJarDebug' as it is up-to-date.
+[        ] work action resolve classes.jar (project :path_provider_android) (Thread[#51,Execution worker,5,main]) started.
+[   +5 ms] IdentityTransform (Thread[#51,Execution worker,5,main]) started.
+[   +3 ms] DexingNoClasspathTransform (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Transform classes.jar (project :path_provider_android) with DexingNoClasspathTransform
+[        ] Caching disabled for DexingNoClasspathTransform: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\path_provider_android\intermediates\runtime_library_classes_jar\debug\bundleLibRuntimeToJarDebug\classes.jar because:
+[        ]   Build cache is disabled
+[        ] Skipping DexingNoClasspathTransform: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\path_provider_android\intermediates\runtime_library_classes_jar\debug\bundleLibRuntimeToJarDebug\classes.jar as it is up-to-date.
+[        ] DexingOutputSplitTransform (Thread[#51,Execution worker,5,main]) started.
+[ +320 ms] Resolve mutations for :permission_handler_android:bundleLibRuntimeToJarDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:bundleLibRuntimeToJarDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :permission_handler_android:bundleLibRuntimeToJarDebug UP-TO-DATE
+[        ] Caching disabled for task ':permission_handler_android:bundleLibRuntimeToJarDebug' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[   +4 ms] Skipping task ':permission_handler_android:bundleLibRuntimeToJarDebug' as it is up-to-date.
+[        ] work action resolve classes.jar (project :permission_handler_android) (Thread[#51,Execution worker,5,main]) started.
+[        ] IdentityTransform (Thread[#51,Execution worker,5,main]) started.
+[        ] DexingNoClasspathTransform (Thread[#51,Execution worker,5,main]) started.
+[        ] > Transform classes.jar (project :permission_handler_android) with DexingNoClasspathTransform
+[        ] Caching disabled for DexingNoClasspathTransform: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\permission_handler_android\intermediates\runtime_library_classes_jar\debug\bundleLibRuntimeToJarDebug\classes.jar because:
+[        ]   Build cache is disabled
+[        ] Skipping DexingNoClasspathTransform: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\permission_handler_android\intermediates\runtime_library_classes_jar\debug\bundleLibRuntimeToJarDebug\classes.jar as it is up-to-date.
+[        ] DexingOutputSplitTransform (Thread[#51,Execution worker,5,main]) started.
+[        ] Resolve mutations for :app:desugarDebugFileDependencies (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:desugarDebugFileDependencies (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :app:desugarDebugFileDependencies UP-TO-DATE
+[        ] Caching disabled for task ':app:desugarDebugFileDependencies' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':app:desugarDebugFileDependencies' as it is up-to-date.
+[        ] Resolve mutations for :path_provider_android:processDebugJavaRes (Thread[#51,Execution worker,5,main]) started.
+[        ] :path_provider_android:processDebugJavaRes (Thread[#51,Execution worker,5,main]) started.
+[ +120 ms] > Task :path_provider_android:processDebugJavaRes NO-SOURCE
+[  +11 ms] file or directory 'C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\android\src\main\resources', not found
+[   +1 ms] file or directory 'C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\android\src\debug\resources', not found
+[   +1 ms] Skipping task ':path_provider_android:processDebugJavaRes' as it has no source files and no previous output files.
+[   +1 ms] work action resolve out (project :path_provider_android) (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] Resolve mutations for :permission_handler_android:processDebugJavaRes (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:processDebugJavaRes (Thread[#51,Execution worker,5,main]) started.
+[  +12 ms] > Task :permission_handler_android:processDebugJavaRes NO-SOURCE
+[        ] file or directory 'C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-13.0.1\android\src\main\resources', not found
+[        ] file or directory 'C:\Users\akshi\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-13.0.1\android\src\debug\resources', not found
+[   +2 ms] Skipping task ':permission_handler_android:processDebugJavaRes' as it has no source files and no previous output files.
+[  +11 ms] work action resolve out (project :permission_handler_android) (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] Resolve mutations for :app:checkDebugDuplicateClasses (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] :app:checkDebugDuplicateClasses (Thread[#51,Execution worker,5,main]) started.
+[ +851 ms] > Task :app:checkDebugDuplicateClasses UP-TO-DATE
+[   +1 ms] Caching disabled for task ':app:checkDebugDuplicateClasses' because:
+[   +2 ms]   Build cache is disabled
+[   +4 ms]   Caching has been disabled for the task
+[   +1 ms] Skipping task ':app:checkDebugDuplicateClasses' as it is up-to-date.
+[   +1 ms] Resolve mutations for :app:mergeExtDexDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:mergeExtDexDebug (Thread[#51,Execution worker,5,main]) started.
+[+1041 ms] > Task :app:mergeExtDexDebug UP-TO-DATE
+[   +1 ms] Caching disabled for task ':app:mergeExtDexDebug' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':app:mergeExtDexDebug' as it is up-to-date.
+[   +6 ms] Resolve mutations for :path_provider_android:bundleLibRuntimeToDirDebug (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] :path_provider_android:bundleLibRuntimeToDirDebug (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :path_provider_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:bundleLibRuntimeToDirDebug' because:
+[   +1 ms]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':path_provider_android:bundleLibRuntimeToDirDebug' as it is up-to-date.
+[        ] work action resolve bundleLibRuntimeToDirDebug (project :path_provider_android) (Thread[#51,Execution worker,5,main]) started.
+[        ] ClassesDirToClassesTransform (Thread[#51,Execution worker,5,main]) started.
+[        ] DexingNoClasspathTransform (Thread[#51,Execution worker,5,main]) started.
+[        ] > Transform bundleLibRuntimeToDirDebug (project :path_provider_android) with DexingNoClasspathTransform
+[        ] Caching disabled for DexingNoClasspathTransform: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\path_provider_android\intermediates\runtime_library_classes_dir\debug\bundleLibRuntimeToDirDebug because:
+[        ]   Build cache is disabled
+[        ] Skipping DexingNoClasspathTransform: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\path_provider_android\intermediates\runtime_library_classes_dir\debug\bundleLibRuntimeToDirDebug as it is up-to-date.
+[        ] DexingOutputSplitTransform (Thread[#51,Execution worker,5,main]) started.
+[        ] Resolve mutations for :permission_handler_android:bundleLibRuntimeToDirDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:bundleLibRuntimeToDirDebug (Thread[#51,Execution worker,5,main]) started.
+[  +67 ms] > Task :permission_handler_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+[        ] Caching disabled for task ':permission_handler_android:bundleLibRuntimeToDirDebug' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':permission_handler_android:bundleLibRuntimeToDirDebug' as it is up-to-date.
+[   +4 ms] work action resolve bundleLibRuntimeToDirDebug (project :permission_handler_android) (Thread[#51,Execution worker,5,main]) started.
+[   +4 ms] ClassesDirToClassesTransform (Thread[#51,Execution worker,5,main]) started.
+[        ] DexingNoClasspathTransform (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Transform bundleLibRuntimeToDirDebug (project :permission_handler_android) with DexingNoClasspathTransform
+[        ] Caching disabled for DexingNoClasspathTransform: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\permission_handler_android\intermediates\runtime_library_classes_dir\debug\bundleLibRuntimeToDirDebug because:
+[        ]   Build cache is disabled
+[        ] Skipping DexingNoClasspathTransform: C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\permission_handler_android\intermediates\runtime_library_classes_dir\debug\bundleLibRuntimeToDirDebug as it is up-to-date.
+[        ] DexingOutputSplitTransform (Thread[#51,Execution worker,5,main]) started.
+[        ] Resolve mutations for :app:mergeLibDexDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:mergeLibDexDebug (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :app:mergeLibDexDebug UP-TO-DATE
+[        ] Caching disabled for task ':app:mergeLibDexDebug' because:
+[   +4 ms]   Build cache is disabled
+[        ] Skipping task ':app:mergeLibDexDebug' as it is up-to-date.
+[        ] Resolve mutations for :app:configureCMakeDebug[arm64-v8a] (Thread[#51,Execution worker,5,main]) started.
+[   +3 ms] :app:configureCMakeDebug[arm64-v8a] (Thread[#51,Execution worker,5,main]) started.
+[+1877 ms] > Task :app:configureCMakeDebug[arm64-v8a]
+[        ] Caching disabled for task ':app:configureCMakeDebug[arm64-v8a]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:configureCMakeDebug[arm64-v8a]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: SDK Manager found the following installed packages: build-tools;35.0.0 build-tools;36.1.0 cmake;3.22.1 cmdline-tools;latest emulator extras;google;Android_Emulator_Hypervisor_Driver ndk;28.2.13676358 platform-tools platforms;android-34 platforms;android-35 platforms;android-36 sources;android-36 system-images;android-36.1;google_apis_playstore;x86_64
+[        ] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|arm64-v8a : Start JSON generation. Platform version: 24 min SDK version: arm64-v8a
+[ +689 ms] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|arm64-v8a : JSON 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\.cxx\debug\3r5x5he4\arm64-v8a\android_gradle_build.json' was up-to-date
+[   +1 ms] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|arm64-v8a : JSON generation completed without problems
+[  +90 ms] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|arm64-v8a : Writing build model to C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\intermediates\cxx\debug\3r5x5he4\logs\arm64-v8a\build_model.json
+[ +168 ms] Resolve mutations for :app:buildCMakeDebug[arm64-v8a] (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:buildCMakeDebug[arm64-v8a] (Thread[#51,Execution worker,5,main]) started.
+[  +68 ms] > Task :app:buildCMakeDebug[arm64-v8a]
+[   +1 ms] Caching disabled for task ':app:buildCMakeDebug[arm64-v8a]' because:
+[   +5 ms]   Build cache is disabled
+[   +1 ms]   Caching has been disabled for the task
+[        ] Task ':app:buildCMakeDebug[arm64-v8a]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: starting build
+[   +1 ms] C/C++: reading expected JSONs
+[        ] C/C++: done reading expected JSONs
+[        ] C/C++: executing build commands for targets that produce .so files or executables
+[        ] C/C++: evaluate miniconfig
+[        ] C/C++: no libraries
+[        ] Resolve mutations for :app:configureCMakeDebug[armeabi-v7a] (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:configureCMakeDebug[armeabi-v7a] (Thread[#51,Execution worker,5,main]) started.
+[ +347 ms] > Task :app:configureCMakeDebug[armeabi-v7a]
+[        ] Caching disabled for task ':app:configureCMakeDebug[armeabi-v7a]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:configureCMakeDebug[armeabi-v7a]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|armeabi-v7a : Start JSON generation. Platform version: 24 min SDK version: armeabi-v7a
+[        ] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|armeabi-v7a : JSON 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\.cxx\debug\3r5x5he4\armeabi-v7a\android_gradle_build.json' was up-to-date
+[        ] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|armeabi-v7a : JSON generation completed without problems
+[        ] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|armeabi-v7a : Writing build model to C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\intermediates\cxx\debug\3r5x5he4\logs\armeabi-v7a\build_model.json
+[        ] Resolve mutations for :app:buildCMakeDebug[armeabi-v7a] (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:buildCMakeDebug[armeabi-v7a] (Thread[#51,Execution worker,5,main]) started.
+[        ] > Task :app:buildCMakeDebug[armeabi-v7a]
+[        ] Caching disabled for task ':app:buildCMakeDebug[armeabi-v7a]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:buildCMakeDebug[armeabi-v7a]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: starting build
+[        ] C/C++: reading expected JSONs
+[        ] C/C++: done reading expected JSONs
+[        ] C/C++: executing build commands for targets that produce .so files or executables
+[        ] C/C++: evaluate miniconfig
+[        ] C/C++: no libraries
+[        ] Resolve mutations for :app:configureCMakeDebug[x86_64] (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:configureCMakeDebug[x86_64] (Thread[#51,Execution worker,5,main]) started.
+[ +347 ms] > Task :app:configureCMakeDebug[x86_64]
+[   +1 ms] Caching disabled for task ':app:configureCMakeDebug[x86_64]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:configureCMakeDebug[x86_64]' is not up-to-date because:
+[  +12 ms]   Task.upToDateWhen is false.
+[   +1 ms] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|x86_64 : Start JSON generation. Platform version: 24 min SDK version: x86_64
+[   +1 ms] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|x86_64 : JSON 'C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\.cxx\debug\3r5x5he4\x86_64\android_gradle_build.json' was up-to-date
+[ +224 ms] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|x86_64 : JSON generation completed without problems
+[   +3 ms] C/C++: C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt debug|x86_64 : Writing build model to C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\intermediates\cxx\debug\3r5x5he4\logs\x86_64\build_model.json
+[  +16 ms] Resolve mutations for :app:buildCMakeDebug[x86_64] (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] :app:buildCMakeDebug[x86_64] (Thread[#51,Execution worker,5,main]) started.
+[ +335 ms] > Task :app:buildCMakeDebug[x86_64]
+[   +1 ms] Caching disabled for task ':app:buildCMakeDebug[x86_64]' because:
+[   +2 ms]   Build cache is disabled
+[   +8 ms]   Caching has been disabled for the task
+[  +38 ms] Task ':app:buildCMakeDebug[x86_64]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: starting build
+[        ] C/C++: reading expected JSONs
+[        ] C/C++: done reading expected JSONs
+[   +5 ms] C/C++: executing build commands for targets that produce .so files or executables
+[   +1 ms] C/C++: evaluate miniconfig
+[        ] C/C++: no libraries
+[        ] Resolve mutations for :app:mergeDebugJniLibFolders (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:mergeDebugJniLibFolders (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :app:mergeDebugJniLibFolders UP-TO-DATE
+[        ] Caching disabled for task ':app:mergeDebugJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':app:mergeDebugJniLibFolders' as it is up-to-date.
+[        ] Resolve mutations for :path_provider_android:mergeDebugJniLibFolders (Thread[#51,Execution worker,5,main]) started.
+[        ] :path_provider_android:mergeDebugJniLibFolders (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :path_provider_android:mergeDebugJniLibFolders UP-TO-DATE
+[   +1 ms] Caching disabled for task ':path_provider_android:mergeDebugJniLibFolders' because:
+[   +4 ms]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':path_provider_android:mergeDebugJniLibFolders' as it is up-to-date.
+[        ] Resolve mutations for :path_provider_android:mergeDebugNativeLibs (Thread[#51,Execution worker,5,main]) started.
+[        ] :path_provider_android:mergeDebugNativeLibs (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :path_provider_android:mergeDebugNativeLibs NO-SOURCE
+[        ] Skipping task ':path_provider_android:mergeDebugNativeLibs' as it has no source files and no previous output files.
+[        ] Resolve mutations for :path_provider_android:copyDebugJniLibsProjectOnly (Thread[#51,Execution worker,5,main]) started.
+[        ] :path_provider_android:copyDebugJniLibsProjectOnly (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :path_provider_android:copyDebugJniLibsProjectOnly UP-TO-DATE
+[        ] Caching disabled for task ':path_provider_android:copyDebugJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[   +5 ms]   Caching has been disabled for the task
+[        ] Skipping task ':path_provider_android:copyDebugJniLibsProjectOnly' as it is up-to-date.
+[        ] work action resolve jni (project :path_provider_android) (Thread[#51,Execution worker,5,main]) started.
+[        ] Resolve mutations for :permission_handler_android:mergeDebugJniLibFolders (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:mergeDebugJniLibFolders (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :permission_handler_android:mergeDebugJniLibFolders UP-TO-DATE
+[        ] Caching disabled for task ':permission_handler_android:mergeDebugJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':permission_handler_android:mergeDebugJniLibFolders' as it is up-to-date.
+[        ] Resolve mutations for :permission_handler_android:mergeDebugNativeLibs (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:mergeDebugNativeLibs (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :permission_handler_android:mergeDebugNativeLibs NO-SOURCE
+[        ] Skipping task ':permission_handler_android:mergeDebugNativeLibs' as it has no source files and no previous output files.
+[   +5 ms] Resolve mutations for :permission_handler_android:copyDebugJniLibsProjectOnly (Thread[#51,Execution worker,5,main]) started.
+[        ] :permission_handler_android:copyDebugJniLibsProjectOnly (Thread[#51,Execution worker,5,main]) started.
+[   +1 ms] > Task :permission_handler_android:copyDebugJniLibsProjectOnly UP-TO-DATE
+[        ] Caching disabled for task ':permission_handler_android:copyDebugJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':permission_handler_android:copyDebugJniLibsProjectOnly' as it is up-to-date.
+[   +1 ms] work action resolve jni (project :permission_handler_android) (Thread[#51,Execution worker,5,main]) started.
+[        ] Resolve mutations for :app:mergeDebugNativeLibs (Thread[#51,Execution worker,5,main]) started.
+[        ] :app:mergeDebugNativeLibs (Thread[#51,Execution worker,5,main]) started.
+[+1566 ms] > Task :app:compileDebugKotlin
+[   +1 ms] i: cannot connect to registry: Connection refused: connect
+[   +1 ms] i: starting the daemon as: C:\Program Files\Android\Android Studio\jbr\bin\java -cp C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-compiler-embeddable\2.1.0\988bf980588bbbcfa1ba19c1ffd7aa869b335a31\kotlin-compiler-embeddable-2.1.0.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-stdlib\2.1.0\85f8b81009cda5890e54ba67d64b5e599c645020\kotlin-stdlib-2.1.0.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-script-runtime\2.1.0\5909da8c57b75a117714ab0e348c86101b7a3284\kotlin-script-runtime-2.1.0.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-reflect\1.6.10\1cbe9c92c12a94eea200d23c2bbaedaf3daf5132\kotlin-reflect-1.6.10.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-daemon-embeddable\2.1.0\420bae1908e4a353f5b56c3c850d24d86367b25d\kotlin-daemon-embeddable-2.1.0.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.intellij.deps\trove4j\1.0.20200330\3afb14d5f9ceb459d724e907a21145e8ff394f02\trove4j-1.0.20200330.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlinx\kotlinx-coroutines-core-jvm\1.6.4\2c997cd1c0ef33f3e751d3831929aeff1390cb30\kotlinx-coroutines-core-jvm-1.6.4.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains\annotations\13.0\919f0dfe192fb4e063e7dacadee7f8bb9a2672a9\annotations-13.0.jar -Djava.awt.headless=true -Djava.rmi.server.hostname=127.0.0.1 -Xmx8G -XX:MaxMetaspaceSize=4G -XX:ReservedCodeCacheSize=512m -Dkotlin.environment.keepalive -ea -XX:+UseCodeCacheFlushing -XX:+UseParallelGC -Dkotlin.daemon.initiator.marker.file=C:\Users\akshi\AppData\Local\Temp\kotlin-compiler-in-android-506082830038170941.alive --add-exports java.base/sun.nio.ch=ALL-UNNAMED org.jetbrains.kotlin.daemon.KotlinCompileDaemon --daemon-runFilesPath C:\Users\akshi\AppData\Local\kotlin\daemon --daemon-autoshutdownIdleSeconds=7200 --daemon-compilerClasspath C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-compiler-embeddable\2.1.0\988bf980588bbbcfa1ba19c1ffd7aa869b335a31\kotlin-compiler-embeddable-2.1.0.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-stdlib\2.1.0\85f8b81009cda5890e54ba67d64b5e599c645020\kotlin-stdlib-2.1.0.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-script-runtime\2.1.0\5909da8c57b75a117714ab0e348c86101b7a3284\kotlin-script-runtime-2.1.0.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-reflect\1.6.10\1cbe9c92c12a94eea200d23c2bbaedaf3daf5132\kotlin-reflect-1.6.10.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-daemon-embeddable\2.1.0\420bae1908e4a353f5b56c3c850d24d86367b25d\kotlin-daemon-embeddable-2.1.0.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.intellij.deps\trove4j\1.0.20200330\3afb14d5f9ceb459d724e907a21145e8ff394f02\trove4j-1.0.20200330.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlinx\kotlinx-coroutines-core-jvm\1.6.4\2c997cd1c0ef33f3e751d3831929aeff1390cb30\kotlinx-coroutines-core-jvm-1.6.4.jar;C:\Users\akshi\.gradle\caches\modules-2\files-2.1\org.jetbrains\annotations\13.0\919f0dfe192fb4e063e7dacadee7f8bb9a2672a9\annotations-13.0.jar
+[        ] i: #1 retrying connecting to the daemon 
+[        ] i: cannot connect to registry: Connection refused: connect
+[ +245 ms] Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[]), areFileChangesKnown=false, modifiedFiles=null, deletedFiles=null, classpathChanges=NotAvailableForNonIncrementalRun, workingDir=C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\kotlin\compileDebugKotlin\cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\kotlin\compileDebugKotlin\local-state\build-history.bin, useModuleDetection=true), usePreciseJavaTracking=true, icFeatures=IncrementalCompilationFeatures(withAbiSnapshot=false, preciseCompilationResultsBackup=true, keepIncrementalCompilationCachesInMemory=true, enableUnsafeIncrementalCompilationForMultiplatform=false), outputFiles=[C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\tmp\kotlin-classes\debug, C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\kotlin\compileDebugKotlin\cacheable, C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\build\app\kotlin\compileDebugKotlin\local-state])
+[+27721 ms] > Task :app:mergeDebugNativeLibs
+[+36788 ms] > Task :app:compileDebugKotlin
+flutter : [  +46 ms] e: file:///C:/Users/akshi/OneDrive/Desktop/Cz_proj/wiztree_android/android/app/src/main/kotlin/com/example/wiztree_android/MainActivity.kt:157:40 Cannot access 'static fun newProcess(p0: Array<(out) String!>, p1: Array<(out) String!>?, p2: String?): ShizukuRemoteProcess!': it is private in 'rikka/shizuku/Shizuku'.
+At line:1 char:65
++ ... roid\Android Studio\jbr'; flutter run -d I2409 --verbose 2>&1 | Out-F ...
++                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo              : NotS    pecified: ([  +    46 ms] e: f...i    zuku/Shizuku'.:    String) [], Rem    oteException
+    + FullyQualifie    dErrorId : Nati    veCommandError
+ 
+[ +103 ms] e: file:///C:/Users/akshi/OneDrive/Desktop/Cz_proj/wiztree_android/android/app/src/main/kotlin/com/example/wiztree_android/MainActivity.kt:182:48 Cannot access 'static fun newProcess(p0: Array<(out) String!>, p1: Array<(out) String!>?, p2: String?): ShizukuRemoteProcess!': it is private in 'rikka/shizuku/Shizuku'.
+[        ] Finished executing kotlin compiler using DAEMON strategy
+[+3201 ms] > Task :app:compileDebugKotlin FAILED
+[        ] > Task :app:mergeDebugNativeLibs UP-TO-DATE
+[        ] Caching disabled for task ':app:mergeDebugNativeLibs' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':app:mergeDebugNativeLibs' as it is up-to-date.
+[ +400 ms] [Incubating] Problems report is available at: file:///C:/Users/akshi/OneDrive/Desktop/Cz_proj/wiztree_android/build/reports/problems/problems-report.html
+[   +1 ms] FAILURE: Build failed with an exception.
+[   +1 ms] * What went wrong:
+[   +1 ms] Execution failed for task ':app:compileDebugKotlin'.
+[  +12 ms] > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+[   +1 ms]    > Compilation error. See log for more details
+[   +2 ms] * Try:
+[  +12 ms] > Run with --debug option to get more log output.
+[   +1 ms] > Run with --scan to get full insights.
+[   +1 ms] > Get more help at https://help.gradle.org.
+[   +1 ms] * Exception is:
+[  +11 ms] org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:compileDebugKotlin'.
+[   +1 ms] 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
+[   +1 ms] 	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:293)
+[   +1 ms] 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
+[   +1 ms] 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+[  +12 ms] 	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+[   +1 ms] 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+[   +1 ms] 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+[  +11 ms] 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+[   +1 ms] 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+[  +20 ms] 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+[   +9 ms] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+[        ] 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+[  +50 ms] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+[        ] 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+[        ] 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+[        ] 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+[        ] 	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:111)
+[  +12 ms] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+[        ] 	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+[        ] 	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+[   +2 ms] 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+[        ] 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+[  +12 ms] 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+[        ] 	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+[        ] 	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+[        ] 	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+[        ] 	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:46)
+[        ] 	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+[        ] 	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+[        ] 	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+[        ] 	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:263)
+[        ] 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+[        ] 	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+[        ] 	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+[        ] 	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+[        ] 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+[        ] 	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
+[        ] 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+[        ] 	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+[        ] 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+[   +8 ms] 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+[        ] 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+[   +2 ms] 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+[        ] 	at java.base/java.lang.Thread.run(Unknown Source)
+[        ] Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+[        ] 	at org.gradle.workers.internal.DefaultWorkerExecutor$WorkItemExecution.waitForCompletion(DefaultWorkerExecutor.java:287)
+[        ] 	at org.gradle.internal.work.DefaultAsyncWorkTracker.lambda$waitForItemsAndGatherFailures$2(DefaultAsyncWorkTracker.java:130)
+[        ] 	at org.gradle.internal.Factories$1.create(Factories.java:31)
+[        ] 	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:335)
+[        ] 	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:318)
+[        ] 	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLock(DefaultWorkerLeaseService.java:323)
+[   +1 ms] 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:126)
+[        ] 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:92)
+[        ] 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForAll(DefaultAsyncWorkTracker.java:78)
+[        ] 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForCompletion(DefaultAsyncWorkTracker.java:66)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:252)
+[ +224 ms] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:30)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:27)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:48)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:229)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:212)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:195)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:162)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+[        ] 	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+[        ] 	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+[        ] 	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+[        ] 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+[        ] 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+[        ] 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:67)
+[        ] 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:37)
+[        ] 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+[        ] 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+[        ] 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+[        ] 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+[   +2 ms] 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
+[        ] 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
+[        ] 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+[        ] 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
+[        ] 	at org.gradle.internal.Either$Right.fold(Either.java:175)
+[        ] 	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+[        ] 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+[   +1 ms] 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+[        ] 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+[        ] 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+[        ] 	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+[        ] 	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+[        ] 	at java.base/java.util.Optional.orElseGet(Unknown Source)
+[        ] 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+[        ] 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+[        ] 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+[        ] 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+[        ] 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+[        ] 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+[   +4 ms] 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+[        ] 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+[        ] 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:65)
+[        ] 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:36)
+[        ] 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:107)
+[        ] 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:56)
+[        ] 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:64)
+[        ] 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:43)
+[        ] 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:125)
+[        ] 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:61)
+[        ] 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+[        ] 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+[        ] 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+[        ] 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+[        ] 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+[        ] 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+[  +13 ms] 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:289)
+[        ] 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+[        ] 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+[        ] 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+[        ] 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+[        ] 	at java.base/java.util.Optional.orElseGet(Unknown Source)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+[        ] 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+[        ] 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+[        ] 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:48)
+[        ] 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:35)
+[        ] 	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:64)
+[        ] 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:127)
+[        ] 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+[        ] 	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+[        ] 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+[        ] 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+[        ] 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+[   +2 ms] 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+[        ] 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+[   +1 ms] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+[        ] 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+[        ] 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+[   +1 ms] 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+[        ] 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+[        ] 	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:111)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+[        ] 	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+[        ] 	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+[        ] 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+[        ] 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+[  +16 ms] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+[        ] 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+[        ] 	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+[        ] 	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+[        ] 	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+[        ] 	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:46)
+[        ] 	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+[        ] 	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+[        ] 	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+[        ] 	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:263)
+[        ] 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+[        ] 	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+[  +42 ms] 	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+[   +3 ms] 	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+[        ] 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+[        ] 	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
+[        ] 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+[        ] 	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+[        ] 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+[        ] 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+[        ] 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+[   +8 ms] 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+[        ] 	at java.base/java.lang.Thread.run(Unknown Source)
+[        ] Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilation error. See log for more details
+[        ] 	at org.jetbrains.kotlin.gradle.tasks.TasksUtilsKt.throwExceptionIfCompilationFailed(tasksUtils.kt:21)
+[        ] 	at org.jetbrains.kotlin.compilerRunner.GradleKotlinCompilerWork.run(GradleKotlinCompilerWork.kt:119)
+[   +1 ms] 	at org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction.execute(GradleCompilerRunnerWithWorkers.kt:76)
+[        ] 	at org.gradle.workers.internal.DefaultWorkerServer.execute(DefaultWorkerServer.java:63)
+[        ] 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:66)
+[        ] 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:62)
+[        ] 	at org.gradle.internal.classloader.ClassLoaderUtils.executeInClassloader(ClassLoaderUtils.java:100)
+[        ] 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.lambda$execute$0(NoIsolationWorkerFactory.java:62)
+[        ] 	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:44)
+[        ] 	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:41)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+[   +9 ms] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+[        ] 	at org.gradle.workers.internal.AbstractWorker.executeWrappedInBuildOperation(AbstractWorker.java:41)
+[        ] 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.execute(NoIsolationWorkerFactory.java:59)
+[        ] 	at org.gradle.workers.internal.DefaultWorkerExecutor.lambda$submitWork$0(DefaultWorkerExecutor.java:174)
+[        ] 	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+[        ] 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runExecution(DefaultConditionalExecutionQueue.java:194)
+[        ] 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.access$700(DefaultConditionalExecutionQueue.java:127)
+[        ] 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner$1.run(DefaultConditionalExecutionQueue.java:169)
+[        ] 	at org.gradle.internal.Factories$1.create(Factories.java:31)
+[        ] 	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:263)
+[        ] 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+[        ] 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:132)
+[        ] 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runBatch(DefaultConditionalExecutionQueue.java:164)
+[        ] 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.run(DefaultConditionalExecutionQueue.java:133)
+[        ] 	... 7 more
+[        ] BUILD FAILED in 4m 24s
+[        ] Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+[        ] You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+[        ] For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+[        ] 76 actionable tasks: 12 executed, 64 up-to-date
+[        ] Watched directory hierarchies: [C:\Users\akshi\FlutterDEV\SDK\flutter\packages\flutter_tools\gradle, C:\Users\akshi\OneDrive\Desktop\Cz_proj\wiztree_android\android]
+[+1537 ms] Running Gradle task 'assembleDebug'... (completed in 268.1s)
+[ +448 ms] Error: Gradle task assembleDebug failed with exit code 1
+[  +16 ms] "flutter run" took 2,80,660ms.
+[ +434 ms] 
+           #0      throwToolExit (package:flutter_tools/src/base/common.dart:34:3)
+           #1      RunCommand.runCommand (package:flutter_tools/src/commands/run.dart:897:9)
+           <asynchronous suspension>
+           #2      FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1559:27)
+           <asynchronous suspension>
+           #3      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #4      CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+           <asynchronous suspension>
+           #5      FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:487:9)
+           <asynchronous suspension>
+           #6      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #7      FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:422:5)
+           <asynchronous suspension>
+           #8      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:104:11)
+           <asynchronous suspension>
+           #9      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #10     main (package:flutter_tools/executable.dart:103:3)
+           <asynchronous suspension>
+
+
+[        ] Running 3 shutdown hooks
+[  +16 ms] Shutdown hooks complete
+[ +231 ms] exiting with code 1
