@@ -1,8 +1,11 @@
+import 'dart:convert';
+import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:permission_handler/permission_handler.dart';
 import 'file_info.dart';
 import 'treemap_widget.dart';
+import 'extension_panel.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -27,6 +30,11 @@ class _HomePageState extends State<HomePage>
   bool _showTreemap = false;
   String _scanPath = '/storage/emulated/0';
   late AnimationController _pulseController;
+  String? _highlightExtension;
+  int _storageFreeBytes = 0;
+  int _storageTotalBytes = 0;
+  List<FileInfo> _flatFiles = [];
+  final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();
 
   final List<Map<String, String>> _scanTargets = [
     {'name': 'Internal Storage', 'path': '/storage/emulated/0'},
@@ -157,38 +165,54 @@ class _HomePageState extends State<HomePage>
     final stopwatch = Stopwatch()..start();
 
     try {
-      final List<dynamic> result = await platform.invokeMethod('scan', {
+      final Uint8List rawBytes = await platform.invokeMethod('scan', {
         'path': _scanPath,
         'useShizuku': _useShizuku,
       });
 
       setState(() {
-        _status = "Processing ${result.length} entries...";
+        _status =
+            "Parsing ${(rawBytes.length / 1024).toStringAsFixed(0)} KB...";
       });
       await Future.delayed(const Duration(milliseconds: 50));
 
-      final tree = _processFiles(result);
+      final flatList = _parseBinaryScanResult(rawBytes);
+      final tree = _buildTree(flatList);
       stopwatch.stop();
 
       int files = 0;
       int dirs = 0;
       int totalSize = 0;
-      for (var item in result) {
-        if (item['isDir'] == true) {
+      for (var item in flatList) {
+        if (item.isDir) {
           dirs++;
         } else {
           files++;
-          totalSize += (item['size'] as num).toInt();
+          totalSize += item.size;
         }
       }
 
+      int freeBytes = 0;
+      int totalBytes = 0;
+      try {
+        final storageInfo = await platform.invokeMethod('getStorageInfo', {
+          'path': _scanPath,
+        });
+        freeBytes = (storageInfo['free'] as num).toInt();
+        totalBytes = (storageInfo['total'] as num).toInt();
+      } catch (_) {}
+
       setState(() {
         _files = tree;
+        _flatFiles = flatList;
         _isLoading = false;
         _totalFiles = files;
         _totalDirs = dirs;
         _totalSize = totalSize;
         _scanDuration = stopwatch.elapsed;
+        _storageFreeBytes = freeBytes;
+        _storageTotalBytes = totalBytes;
+        _highlightExtension = null;
         _status = "Scan complete";
       });
     } on PlatformException catch (e) {
@@ -206,16 +230,39 @@ class _HomePageState extends State<HomePage>
     }
   }
 
-  List<FileInfo> _processFiles(List<dynamic> scannerResult) {
+  List<FileInfo> _parseBinaryScanResult(Uint8List bytes) {
+    final data = ByteData.sublistView(bytes);
+    final List<FileInfo> items = [];
+    int offset = 0;
+
+    while (offset + 13 <= bytes.length) {
+      final type = data.getUint8(offset);
+      offset += 1;
+      final size = data.getInt64(offset, Endian.big);
+      offset += 8;
+      final pathLen = data.getInt32(offset, Endian.big);
+      offset += 4;
+
+      if (offset + pathLen > bytes.length) break;
+
+      final path = utf8.decode(bytes.sublist(offset, offset + pathLen));
+      offset += pathLen;
+
+      items.add(FileInfo(path: path, size: size, isDir: type == 0));
+    }
+
+    return items;
+  }
+
+  List<FileInfo> _buildTree(List<FileInfo> flatList) {
     Map<String, FileInfo> nodeMap = {};
     List<FileInfo> roots = [];
 
-    for (var item in scannerResult) {
-      final fileInfo = FileInfo.fromMap(item);
-      nodeMap[fileInfo.path] = fileInfo;
+    for (var node in flatList) {
+      nodeMap[node.path] = node;
     }
 
-    for (var node in nodeMap.values) {
+    for (var node in flatList) {
       String path = node.path;
       int lastSlash = path.lastIndexOf('/');
       if (lastSlash <= 0) {
@@ -400,6 +447,7 @@ class _HomePageState extends State<HomePage>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      key: _scaffoldKey,
       appBar: AppBar(
         title: const Row(
           children: [
@@ -420,6 +468,12 @@ class _HomePageState extends State<HomePage>
           ],
         ),
         actions: [
+          if (_files.isNotEmpty)
+            IconButton(
+              onPressed: () => _scaffoldKey.currentState?.openEndDrawer(),
+              icon: const Icon(Icons.extension_rounded, color: Colors.white70),
+              tooltip: "Extensions",
+            ),
           if (_files.isNotEmpty)
             IconButton(
               onPressed: () => setState(() => _showTreemap = !_showTreemap),
@@ -496,11 +550,22 @@ class _HomePageState extends State<HomePage>
       body: Column(
         children: [
           _buildStatusBar(),
+          if (_storageTotalBytes > 0 && _files.isNotEmpty) _buildStorageBar(),
           if (!_shizukuAlive) _buildShizukuBanner(),
           if (_isLoading) _buildLoadingIndicator(),
           if (!_isLoading) _buildContent(),
         ],
       ),
+      endDrawer: _files.isNotEmpty
+          ? ExtensionPanel(
+              allFiles: _flatFiles,
+              activeExtension: _highlightExtension,
+              onExtensionTap: (ext) {
+                setState(() => _highlightExtension = ext);
+                Navigator.of(context).pop();
+              },
+            )
+          : null,
       floatingActionButton: _isLoading
           ? null
           : FloatingActionButton.extended(
@@ -670,6 +735,337 @@ class _HomePageState extends State<HomePage>
     );
   }
 
+  Widget _buildStorageBar() {
+    final used = _storageTotalBytes - _storageFreeBytes;
+    final pct = _storageTotalBytes > 0 ? used / _storageTotalBytes : 0.0;
+    final barColor = pct > 0.9
+        ? const Color(0xFFE74C3C)
+        : pct > 0.7
+        ? Colors.orange
+        : const Color(0xFF6C63FF);
+
+    return Container(
+      margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+      padding: const EdgeInsets.all(10),
+      decoration: BoxDecoration(
+        color: const Color(0xFF1E1E2E),
+        borderRadius: BorderRadius.circular(10),
+        border: Border.all(color: const Color(0xFF2A2A3E)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Text(
+                '${_formatSize(used)} used of ${_formatSize(_storageTotalBytes)}',
+                style: const TextStyle(fontSize: 11, color: Colors.white70),
+              ),
+              Text(
+                '${_formatSize(_storageFreeBytes)} free',
+                style: const TextStyle(fontSize: 11, color: Colors.white38),
+              ),
+            ],
+          ),
+          const SizedBox(height: 6),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(4),
+            child: SizedBox(
+              height: 8,
+              child: Stack(
+                children: [
+                  Container(color: const Color(0xFF2A2A3E)),
+                  FractionallySizedBox(
+                    widthFactor: pct.clamp(0.0, 1.0),
+                    child: Container(
+                      decoration: BoxDecoration(
+                        gradient: LinearGradient(
+                          colors: [barColor, barColor.withValues(alpha: 0.6)],
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _showContextMenu(FileInfo item) {
+    showModalBottomSheet(
+      context: context,
+      backgroundColor: const Color(0xFF1E1E2E),
+      shape: const RoundedRectangleBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(16)),
+      ),
+      builder: (ctx) {
+        return SafeArea(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Container(
+                width: 40,
+                height: 4,
+                margin: const EdgeInsets.symmetric(vertical: 8),
+                decoration: BoxDecoration(
+                  color: Colors.white24,
+                  borderRadius: BorderRadius.circular(2),
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 8,
+                ),
+                child: Row(
+                  children: [
+                    Icon(
+                      item.isDir
+                          ? Icons.folder_rounded
+                          : Icons.insert_drive_file_rounded,
+                      color: const Color(0xFF6C63FF),
+                      size: 24,
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            item.name,
+                            style: const TextStyle(
+                              fontWeight: FontWeight.bold,
+                              fontSize: 14,
+                              color: Colors.white,
+                            ),
+                          ),
+                          Text(
+                            _formatSize(item.size),
+                            style: const TextStyle(
+                              fontSize: 11,
+                              color: Colors.white38,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const Divider(color: Color(0xFF2A2A3E)),
+              if (!item.isDir) ...[
+                ListTile(
+                  leading: const Icon(
+                    Icons.open_in_new_rounded,
+                    color: Colors.white70,
+                  ),
+                  title: const Text(
+                    'Open File',
+                    style: TextStyle(color: Colors.white, fontSize: 14),
+                  ),
+                  onTap: () async {
+                    Navigator.pop(ctx);
+                    try {
+                      await platform.invokeMethod('openFile', {
+                        'path': item.path,
+                      });
+                    } catch (e) {
+                      if (mounted) {
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          SnackBar(
+                            content: Text('Cannot open: $e'),
+                            backgroundColor: Colors.red.shade800,
+                          ),
+                        );
+                      }
+                    }
+                  },
+                ),
+              ],
+              ListTile(
+                leading: const Icon(
+                  Icons.folder_open_rounded,
+                  color: Colors.white70,
+                ),
+                title: const Text(
+                  'Show in Folder',
+                  style: TextStyle(color: Colors.white, fontSize: 14),
+                ),
+                onTap: () {
+                  Navigator.pop(ctx);
+                  final parentPath = item.path.substring(
+                    0,
+                    item.path.lastIndexOf('/'),
+                  );
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      content: Text(
+                        'Path: $parentPath',
+                        style: const TextStyle(fontSize: 12),
+                      ),
+                      backgroundColor: const Color(0xFF2A2A3E),
+                      behavior: SnackBarBehavior.floating,
+                    ),
+                  );
+                },
+              ),
+              ListTile(
+                leading: const Icon(
+                  Icons.info_outline_rounded,
+                  color: Colors.white70,
+                ),
+                title: const Text(
+                  'File Properties',
+                  style: TextStyle(color: Colors.white, fontSize: 14),
+                ),
+                onTap: () {
+                  Navigator.pop(ctx);
+                  _showFileProperties(item);
+                },
+              ),
+              ListTile(
+                leading: const Icon(
+                  Icons.delete_outline_rounded,
+                  color: Color(0xFFE74C3C),
+                ),
+                title: const Text(
+                  'Delete',
+                  style: TextStyle(color: Color(0xFFE74C3C), fontSize: 14),
+                ),
+                onTap: () {
+                  Navigator.pop(ctx);
+                  _confirmDelete(item);
+                },
+              ),
+              const SizedBox(height: 8),
+            ],
+          ),
+        );
+      },
+    );
+  }
+
+  void _showFileProperties(FileInfo item) {
+    showDialog(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        backgroundColor: const Color(0xFF1E1E2E),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        title: Text(
+          item.name,
+          style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+        ),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            _propRow('Path', item.path),
+            _propRow('Size', _formatSize(item.size)),
+            _propRow(
+              'Type',
+              item.isDir
+                  ? 'Directory'
+                  : (item.extension.isEmpty ? 'File' : '.${item.extension}'),
+            ),
+            if (item.isDir)
+              _propRow('Children', '${item.children.length} items'),
+          ],
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx),
+            child: const Text('Close'),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _propRow(String label, String value) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 4),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          SizedBox(
+            width: 60,
+            child: Text(
+              label,
+              style: const TextStyle(color: Colors.white38, fontSize: 12),
+            ),
+          ),
+          Expanded(
+            child: Text(
+              value,
+              style: const TextStyle(color: Colors.white70, fontSize: 12),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _confirmDelete(FileInfo item) {
+    showDialog(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        backgroundColor: const Color(0xFF1E1E2E),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        title: const Text(
+          'Delete?',
+          style: TextStyle(color: Color(0xFFE74C3C)),
+        ),
+        content: Text(
+          'Delete "${item.name}"?\n${_formatSize(item.size)}',
+          style: const TextStyle(color: Colors.white70),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx),
+            child: const Text('Cancel'),
+          ),
+          TextButton(
+            onPressed: () async {
+              Navigator.pop(ctx);
+              try {
+                await platform.invokeMethod('deleteFile', {
+                  'path': item.path,
+                  'useShizuku': _useShizuku,
+                });
+                if (mounted) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    const SnackBar(
+                      content: Text('Deleted'),
+                      backgroundColor: Color(0xFF2ECC71),
+                    ),
+                  );
+                  _scanStorage();
+                }
+              } catch (e) {
+                if (mounted) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      content: Text('Delete failed: $e'),
+                      backgroundColor: Colors.red.shade800,
+                    ),
+                  );
+                }
+              }
+            },
+            child: const Text(
+              'Delete',
+              style: TextStyle(color: Color(0xFFE74C3C)),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _buildLoadingIndicator() {
     return Expanded(
       child: Center(
@@ -745,6 +1141,8 @@ class _HomePageState extends State<HomePage>
           child: TreemapWidget(
             items: _files,
             totalSize: _totalSize,
+            highlightExtension: _highlightExtension,
+            freeSpaceBytes: _storageFreeBytes,
             onTap: (item) {
               if (item.isDir && item.children.isNotEmpty) {
                 Navigator.push(
@@ -758,6 +1156,7 @@ class _HomePageState extends State<HomePage>
                 );
               }
             },
+            onLongPress: (item) => _showContextMenu(item),
           ),
         ),
       );
