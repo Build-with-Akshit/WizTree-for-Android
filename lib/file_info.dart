@@ -19,7 +19,20 @@ class FileInfo {
     );
   }
 
-  String get name => path.split('/').last.isEmpty ? path : path.split('/').last;
+  String get name {
+    final last = path.split('/').last;
+    return last.isEmpty ? path : last;
+  }
+
+  String get extension {
+    if (isDir) return '';
+    final parts = name.split('.');
+    return parts.length > 1 ? parts.last.toLowerCase() : '';
+  }
+
+  double get percentage {
+    return 0;
+  }
 
   void calculateSize() {
     if (!isDir) return;
@@ -29,5 +42,10 @@ class FileInfo {
       sum += child.size;
     }
     size = sum;
+  }
+
+  double percentageOf(int totalSize) {
+    if (totalSize == 0) return 0;
+    return (size / totalSize) * 100;
   }
 }
